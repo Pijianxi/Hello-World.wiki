@@ -56,7 +56,7 @@ D3 supports so-called “modern” browsers, which generally means everything _e
 
 D3 also runs on [Node](http://nodejs.org/) and [web workers](http://www.whatwg.org/specs/web-apps/current-work/multipage/workers.html). To use the DOM in Node, you must provide your own DOM implementation; [JSDOM](https://github.com/tmpvar/jsdom) is recommended. To avoid defining a global `document`, pass a DOM element to d3.select or a NodeList to d3.selectAll, like so:
 
-```html
+```js
 var d3 = require("d3"),
     jsdom = require("jsdom");
 
